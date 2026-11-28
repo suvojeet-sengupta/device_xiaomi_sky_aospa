@@ -65,15 +65,14 @@
         <!-- Type="3", FA launch boost of 15sec -->
         <Config
            Id="0x00001081" Type="3" Enable="true" Timeout="15000"
-          Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055, 0x40408000, 0x5,
-          0x40C74000, 0xF0" />
+          Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055" />
 
         <!-- LPM Bias resource opcode, value-->
         <!-- SCHED_BUSY_HYSTERSIS_CPU_MASK resource opcode, value-->
 
         <Config
            Id="0x00001081" Type="3" Enable="true" Timeout="15000" Target="montagueqmb"
-           Resources="0x40408000, 0x5, 0x40C74000, 0xF0" />
+           Resources="" />
 
     <!-- config_gameboost -->
         <!-- SCHEDBOOST resource opcode, value-->
@@ -84,14 +83,13 @@
         <!-- Type="4", FA launch boost of 15sec -->
         <Config
             Id="0x00001081" Type="4" Enable="true" Timeout="15000"
-           Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055, 0x40408000, 0x5,
-           0x40C74000, 0xF0" />
+           Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055" />
 
         <!-- LPM Bias resource opcode, value-->
         <!-- SCHED_BUSY_HYSTERSIS_CPU_MASK resource opcode, value-->
         <Config
             Id="0x00001081" Type="4" Enable="true" Timeout="15000" Target="montagueqmb"
-            Resources="0x40408000, 0x5, 0x40C74000, 0xF0" />
+            Resources="" />
 
     <!-- config_enableLaunchBoost6-->
         <!-- SLB_BIG, val-->
@@ -105,9 +103,7 @@
             Id="0x00001081" Type="6" Enable="true" Timeout="2000"
             Resources="0x40C68000, 60,
                        0x40800000, 1132,
-                       0x41448000, 20000,
-                       0x40408000, 0x63,
-                       0x40C74000, 0xF0" />
+                       0x41448000, 20000" />
 
         <!-- MIN_FREQ_LITTLE, val MHz -->
         <!-- CPU_DOWN_FREQ_THRESHOLD_US LITTLE, val us -->
@@ -118,9 +114,7 @@
         <Config
             Id="0x00001081" Type="6" Enable="true" Timeout="2000" Target="montagueqmb"
             Resources="0x40800100, 1094,
-                       0x41448100, 20000,
-                       0x40408000, 0x63,
-                       0x40C74000, 0xF0" />
+                       0x41448100, 20000" />
 
     <!--Lightning Launch Base -->
         <!-- SCHEDBOOST resource opcode, value-->
@@ -158,8 +152,7 @@
         <!-- Type="8", main launch of 2sec -->
         <Config
             Id="0x00001081" Type="8" Enable="true" Timeout="2000"
-            Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055, 0x40408000, 0x5,
-          0x40C74000, 0xF0" />
+            Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055" />
 
     <!--Lightning Game Launch -->
         <!-- SCHEDBOOST resource opcode, value-->
@@ -174,12 +167,9 @@
         <!-- Type="9", main launch of 2sec -->
         <Config
             Id="0x00001081" Type="9" Enable="true" Timeout="2000"
-            Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055,
-           0x40C74000, 0xF0, 0x40C68000, 60,
+            Resources="0x40C00000, 0x3, 0x40CF4000, 0x00640055, 0x40C68000, 60,
                        0x40800000, 1132,
-                       0x41448000, 20000,
-                       0x40408000, 0x63,
-                       0x40C74000, 0xF0" />
+                       0x41448000, 20000" />
 
     <!--Activity lauch boost-->
         <!-- SCHEDBOOST resource opcode, value-->
@@ -254,7 +244,7 @@
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="90"
             Resources="0x40800000, 1190, 0x40800100, 940,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27" />
+                       0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -268,13 +258,13 @@
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x41000000, 3,
                        0x40C78000, 0, 0x40C7C000, 0" />
 
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="120" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 2,
+                       0x40C00000, 2, 0x41000000, 2,
                        0x40C78000, 0, 0x40C7C000, 0" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -290,13 +280,13 @@
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="144" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x41000000, 3,
                        0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60" />
 
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="144" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 2,
+                       0x40C00000, 2, 0x41000000, 2,
                        0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60" />
 
         <!--Horizontal Scroll boost-->
@@ -324,7 +314,7 @@
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="90"
             Resources="0x40800000, 1190, 0x40800100, 940,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27" />
+                       0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -338,13 +328,13 @@
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x41000000, 3,
                        0x40C78000, 0, 0x40C7C000, 0" />
 
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="120" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 2,
+                       0x40C00000, 2, 0x41000000, 2,
                        0x40C78000, 0, 0x40C7C000, 0" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -360,13 +350,13 @@
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="144" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x41000000, 3,
                        0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60" />
 
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="144" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 2,
+                       0x40C00000, 2, 0x41000000, 2,
                        0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60" />
 
     <!--Prefling Scroll boost-->
@@ -398,8 +388,8 @@
 
         <Config
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="90"
-            Resources="0x40800000, 1497, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27,
+            Resources="0x40800000, 1190, 0x40800100, 940,
+                       0x40C00000, 2,
                        0x42804000, 0, 0x42C20000, 1" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -415,7 +405,7 @@
         <Config
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x41000000, 3,
                        0x40C78000, 0, 0x40C7C000, 0, 0x42C20000, 1" />
 
         <!-- GPU_MIN_POWER_LEVEL resource opcode,value-->
@@ -423,7 +413,7 @@
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="120"
             Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 2,
+                       0x40C00000, 2, 0x41000000, 2,
                        0x40C78000, 0, 0x40C7C000, 0, 0x42C20000, 1, 0x42804000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -440,7 +430,7 @@
         <Config
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="144" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x41000000, 3,
                        0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60, 0x42C20000, 1" />
 
         <!-- GPU_MIN_POWER_LEVEL resource opcode,value-->
@@ -448,7 +438,7 @@
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="144"
             Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 2,
+                       0x40C00000, 2, 0x41000000, 2,
                        0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60, 0x42C20000, 1,
                        0x42804000, 2" />
 
@@ -745,40 +735,34 @@
         <Config
             Id="0x00001080" Type="6" Enable="true" Target="parrot"
             Resources="0x40800000, 960, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="6" Enable="true" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 960, 0x40C00000, 2,
-                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="6" Enable="true" Fps="90" Target="parrot"
             Resources="0x40800000, 1497, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="6" Enable="true" Fps="90"
             Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1190, 0x40C00000, 2,
-                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="6" Enable="true" Fps="120, 144, 180" Target="parrot"
             Resources="0x40800000, 1900, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
          <Config
             Id="0x00001080" Type="6" Enable="true" Fps="120, 144, 180"
             Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40C00000, 2,
-                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
         <Config
@@ -800,39 +784,33 @@
         <Config
             Id="0x00001080" Type="7" Enable="true" Target="parrot"
             Resources="0x40800000, 1190, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1190, 0x40C00000, 2,
-                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Fps="90" Target="parrot"
             Resources="0x40800000, 1497, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Fps="90" Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1497, 0x40C00000, 2,
-                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Fps="120, 144, 180" Target="parrot"
             Resources="0x40800000, 1900, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Fps="120, 144, 180"
             Target="ravelin,montague,montaguep"
             Resources="0x40800000, 1900, 0x40C00000, 2,
-                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x42C20000, 1" />
+                       0x41000000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0, 0x41008000, 0, 0x42C20000, 1" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
         <Config
