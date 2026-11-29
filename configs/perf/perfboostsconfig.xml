@@ -37,7 +37,7 @@
         <Config
            Id="0x00001081" Type="1" Enable="true" Timeout="1000" Target="ravelin,montague,montaguep"
            Resources="0x40C00000, 0x1, 0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                      0x40800000, 1190, 0x40800100, 940" />
+                      0x40800000, 1190, 0x40800100, 821" />
 
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value-->
@@ -139,7 +139,7 @@
         <Config
             Id="0x00001081" Type="7" Enable="true" Timeout="1000" Target="ravelin,montague,montaguep"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                      0x40800000, 1190, 0x40800100, 940, 0x40400000, 0x1,
+                      0x40800000, 1190, 0x40800100, 821, 0x40400000, 0x1,
                       0x42C10000, 0x1,
                       0x42834000, 1, 0x40C80000, 0x0" />
 
@@ -204,7 +204,7 @@
         <Config
             Id="0x00001083" Enable="true" Timeout="400"
             Resources="0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                       0x40800000, 0xFFFF, 0x40800100, 0xFFFF" />
+                       0x40800000, 1497, 0x40800100, 1478" />
 
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value-->
@@ -227,7 +227,7 @@
         <!-- Type="1", Vertical Scroll boost -->
         <Config
             Id="0x00001080" Type="1" Enable="true"
-            Resources="0x40800000, 960, 0x40800100, 940,
+            Resources="0x40800000, 960, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -243,7 +243,7 @@
 
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="90"
-            Resources="0x40800000, 1190, 0x40800100, 940,
+            Resources="0x40800000, 1190, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -293,7 +293,7 @@
         <!-- Type="2", Horizontal Scroll boost -->
         <Config
             Id="0x00001080" Type="2" Enable="true"
-            Resources="0x40800000, 960, 0x40800100, 940,
+            Resources="0x40800000, 960, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -309,7 +309,7 @@
 
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="90"
-            Resources="0x40800000, 1190, 0x40800100, 940,
+            Resources="0x40800000, 1190, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -360,7 +360,7 @@
 
         <Config
             Id="0x00001080" Type="4" Enable="true" Timeout="80"
-            Resources="0x40800000, 960, 0x40800100, 940,
+            Resources="0x40800000, 960, 0x40800100, 821,
                        0x40C00000, 2, 0x42804000, 0, 0x42C20000, 1" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -380,7 +380,7 @@
 
         <Config
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="90"
-            Resources="0x40800000, 1190, 0x40800100, 940,
+            Resources="0x40800000, 1190, 0x40800100, 821,
                        0x40C00000, 2,
                        0x42804000, 0, 0x42C20000, 1" />
 
@@ -462,7 +462,7 @@
         <!-- Type="1", Drag boost -->
         <Config
              Id="0x00001087" Type="1" Enable="true" Timeout="0"
-             Resources="0x40800000, 960, 0x40800100, 940" />
+             Resources="0x40800000, 960, 0x40800100, 821" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
         <Config
@@ -510,7 +510,7 @@
         <Config
             Id="0x00001089" Enable="true" Timeout="1500"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                       0x40800000, 0xFFFF, 0x40800100, 0xFFFF" />
+                       0x40800000, 1497, 0x40800100, 1478" />
 
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value-->
@@ -782,7 +782,7 @@
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Timeout="1000" Fps="90" Target="ravelin,montague,montaguep"
-            Resources="0x40800000, 1190, 0x40800100, 940, 0x40C00000, 2,
+            Resources="0x40800000, 1190, 0x40800100, 821, 0x40C00000, 2,
                        0x41000000, 2, 0x43480000, 0xAAE60, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
