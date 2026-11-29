@@ -12,6 +12,19 @@
       "url": "https://github.com/suvojeet-sengupta/ota_sky/releases/download/sky-20261122/aospa-calcite-unofficial-sky-20261122.zip",
       "version": "Calcite",
       "version_code": "20261122"
+    },
+    {
+      "android_spl": "2026-08-05",
+      "build_type": "unofficial-staged",
+      "changelog_device": "Changes\n- Fixed the black screen and blinking when waking the phone on 36_02 panels: touch now starts after the display is fully on\n- Fixed the screen staying off after a call: taking the phone away from your ear turns it back on, and double tap, lift and the first power press work again\n- The boot logo no longer disappears during boot\n- Lift to wake (Settings > Display) and double tap the status bar to sleep (Settings > System > Gestures)\n- Blur switches in Settings > Display: turn off all blur, or only the panel and Quick Settings blur\n- Lighter blur everywhere: every blur costs 2 render passes on the Adreno 613 instead of 3, and app launches skip the launcher blur\n- New Quick Settings tiles: Network mode (5G or 4G) and CPU temperature\n- The mobile data tile turns data on and off right away\n- Charging speed in Settings > Battery: Fast (smart charging, default) or Super fast (force fast charging). Smart charging now allows up to 41 \u00b0C with a 1.8 A floor\n- VoNR on Jio: 5G SA calls stay on 5G\n- Always-on display and ambient display are back\n- Better battery: lower scroll, animation and launch boosts that let go sooner, no clock boost while waiting on storage, background apps capped on the little cores, no full-speed CPUs during Play Store downloads and installs, slower memory clock at light load\n- Faster reaction to new work and a newer CPU idle governor\n- zram now managed by Android 17's mmd (100% of RAM, idle pages recompressed with zstd, coldest pages written back to storage), and the Memory Limiter keeps one growing background app from clearing all the others\n- My photos in the wallpaper picker opens the system photo picker\n\nOTA updates\n- Phones on 20261025 or newer update through Settings > System > System update. Older builds flash this one from recovery once",
+      "datetime": "1795880351",
+      "filename": "aospa-calcite-unofficial-sky-20261129.zip",
+      "maintainer": "Suvojeet Sengupta",
+      "recovery_sha256": "09ca958864c6f22fe06cc4dad4189d38508d7c9316f6368f44e59041bfa3418e",
+      "size": "1863076722",
+      "url": "https://github.com/suvojeet-sengupta/ota_sky/releases/download/sky-20261129/aospa-calcite-unofficial-sky-20261129.zip",
+      "version": "Calcite",
+      "version_code": "20261129"
     }
   ]
 }

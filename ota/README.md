@@ -27,6 +27,15 @@ is all a release needs.
 3. Commit `ota/sky.json` and push `calcite-6.6`. Phones see the build on their
    next check, or when you tap "Check for update".
 
+### Staging a build
+
+To push a build to the feed without offering it yet, set its `build_type` to
+`unofficial-staged`. ParanoidHub skips entries whose `build_type` isn't the
+phone's `unofficial`, so phones keep getting the previous live entry. To make
+the staged build live, change its `build_type` to `unofficial`, then commit
+and push. Keep the previous entry next to it; with several matching entries
+ParanoidHub offers the newest.
+
 To pull a broken build, revert that commit. A feed with an empty `updates`
 list offers nothing.
 
