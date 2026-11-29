@@ -12,12 +12,13 @@
 <!--follow the number format rules while specifying number, can be given
     in any format-->
 
-<!--sky: at 90 Hz, light and medium scrolls (vertical, horizontal and
-    silky types 5 and 6) floor the big cluster at 1190 or 960 MHz and the
-    little one at 940 MHz instead of holding both at about 1.5 GHz for the
-    whole scroll. schedutil and CASS raise the clock when a frame needs it.
-    Fling starts (type 4), heavy scrolls (type 7) and launches keep their
-    boosts.-->
+<!--sky: light and medium scrolls (vertical, horizontal and silky types
+    5 and 6) floor the big cluster at 960 MHz at 90 Hz and 691 MHz at
+    60 Hz, and the little one at 821 MHz, instead of holding both at about
+    1.5 GHz for the whole scroll. Animations and rotation floor both
+    clusters one step under 1.5 GHz. schedutil and CASS raise the clock
+    when a frame needs it. Fling starts (type 4), heavy scrolls (type 7)
+    and launches keep their boosts.-->
 
 <BoostConfigs>
     <PerfBoost>
@@ -204,7 +205,7 @@
         <Config
             Id="0x00001083" Enable="true" Timeout="400"
             Resources="0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                       0x40800000, 1497, 0x40800100, 1478" />
+                       0x40800000, 1344, 0x40800100, 1286" />
 
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value-->
@@ -227,7 +228,7 @@
         <!-- Type="1", Vertical Scroll boost -->
         <Config
             Id="0x00001080" Type="1" Enable="true"
-            Resources="0x40800000, 960, 0x40800100, 821,
+            Resources="0x40800000, 691, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -243,7 +244,7 @@
 
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="90"
-            Resources="0x40800000, 1190, 0x40800100, 821,
+            Resources="0x40800000, 960, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -293,7 +294,7 @@
         <!-- Type="2", Horizontal Scroll boost -->
         <Config
             Id="0x00001080" Type="2" Enable="true"
-            Resources="0x40800000, 960, 0x40800100, 821,
+            Resources="0x40800000, 691, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
@@ -309,7 +310,7 @@
 
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="90"
-            Resources="0x40800000, 1190, 0x40800100, 821,
+            Resources="0x40800000, 960, 0x40800100, 821,
                        0x40C00000, 2" />
 
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -510,7 +511,7 @@
         <Config
             Id="0x00001089" Enable="true" Timeout="1500"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                       0x40800000, 1497, 0x40800100, 1478" />
+                       0x40800000, 1344, 0x40800100, 1286" />
 
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value-->
@@ -734,7 +735,7 @@
         <Config
             Id="0x00001080" Type="6" Enable="true" Fps="90"
             Target="ravelin,montague,montaguep"
-            Resources="0x40800000, 1190, 0x40C00000, 2,
+            Resources="0x40800000, 960, 0x40C00000, 2,
                        0x41000000, 2, 0x43480000, 0xAAE60, 0x41008000, 0, 0x42C20000, 1" />
 
         <Config
