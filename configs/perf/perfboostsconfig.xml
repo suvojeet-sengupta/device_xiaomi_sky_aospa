@@ -18,7 +18,9 @@
     1.5 GHz for the whole scroll. Animations and rotation floor both
     clusters one step under 1.5 GHz. schedutil and CASS raise the clock
     when a frame needs it. Fling starts (type 4), heavy scrolls (type 7)
-    and launches keep their boosts.-->
+    and launches keep their boosts. The drag boost lets go after 1 s even
+    with a finger still on the screen, and the MTP boost, held for the
+    whole USB file transfer session, sets no clock floors.-->
 
 <BoostConfigs>
     <PerfBoost>
@@ -444,8 +446,7 @@
         <Config
             Id="0x00001086" Enable="true"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFFF, 0x40804100, 0xFFFF,
-                       0x40800000, 1382, 0x40800100, 1363, 0x42C10000, 0x1,
-                       0x40c48000, 0x7F" />
+                       0x42C10000, 0x1, 0x40c48000, 0x7F" />
 
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value-->
@@ -462,7 +463,7 @@
 
         <!-- Type="1", Drag boost -->
         <Config
-             Id="0x00001087" Type="1" Enable="true" Timeout="0"
+             Id="0x00001087" Type="1" Enable="true" Timeout="1000"
              Resources="0x40800000, 960, 0x40800100, 821" />
 
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
