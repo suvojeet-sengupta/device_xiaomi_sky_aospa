@@ -32,9 +32,14 @@ on property:vendor.post_boot.parsed=1
     # write /proc/sys/kernel/sched_group_downmigrate 80
 
     # Configure uclamp
+    # Background and system-background only run on the little cores (cpuset
+    # 0-3), and a little core's full capacity is about 478 of 1024, so a cap
+    # of 50 never limited anything. 20 keeps background work at or under
+    # 1094 MHz and 30 keeps system-background at or under 1632 MHz. A
+    # foreground or top-app task on the same core lifts the cap.
     write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
-    write /dev/cpuctl/background/cpu.uclamp.max 50
-    write /dev/cpuctl/system-background/cpu.uclamp.max 50
+    write /dev/cpuctl/background/cpu.uclamp.max 20
+    write /dev/cpuctl/system-background/cpu.uclamp.max 30
     write /dev/cpuctl/dex2oat/cpu.uclamp.max 60
     # Setup cpu.shares to throttle background groups (bg ~ 5% sysbg ~ 5% dex2oat ~2.5%)
     write /dev/cpuctl/background/cpu.shares 1024
