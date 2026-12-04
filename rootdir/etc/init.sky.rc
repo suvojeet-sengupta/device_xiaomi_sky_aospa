@@ -239,10 +239,12 @@ on boot
     chmod 0660 /sys/bus/platform/devices/soc:fpc1020/power_ctrl
     chmod 0660 /sys/bus/platform/devices/soc:fpc1020/regulator_enable
     chmod 0660 /sys/bus/platform/devices/soc:fpc1020/screen
-    chown system system /proc/touchscreen/proximity_switch
+    # The touchscreen proximity left the screen black in calls: keep it off,
+    # so the sensors HAL cannot turn it on.
+    chown root root /proc/touchscreen/proximity_switch
     chown system system /proc/touchscreen/store_data_proximity
     chown system system /sys/class/touch/touch_dev/gesture_double_tap_enabled
-    chmod 0664 /proc/touchscreen/proximity_switch
+    chmod 0444 /proc/touchscreen/proximity_switch
     chmod 0664 /proc/touchscreen/store_data_proximity
     chmod 0664 /sys/class/touch/touch_dev/gesture_double_tap_enabled
 
